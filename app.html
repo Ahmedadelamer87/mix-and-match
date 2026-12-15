@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0D4651">
+<title>Mix &amp; Match</title>
+<meta name="description" content="Nahdi Mix & Match: type the guest's lab tests and get the best price straight away: a Nahdi Well package, Mix & Match single tests, or both. Arabic and English.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;
+ --teal:#0D4651;--blue:#117EC2;--green:#75C044;--red:#EC1F27;--purple:#A3258E;
+ --pri:#0D4651;--pri-2:#117EC2;--ok:#2F7D1E;--ink:#0B2E36;--muted:#4D6A71;--line:rgba(13,70,81,.12);
+ --panel:linear-gradient(180deg,rgba(255,255,255,.7),rgba(255,255,255,.52));--panel-edge:rgba(255,255,255,.85);
+ --panel-sh:inset 0 1px 0 #fff,0 0 0 .5px rgba(13,70,81,.1),0 18px 40px -18px rgba(13,70,81,.35);
+ --glass:linear-gradient(180deg,rgba(255,255,255,.62) 0%,rgba(255,255,255,.22) 42%,rgba(255,255,255,.12) 68%,rgba(255,255,255,.34) 100%);
+ --glass-h:linear-gradient(180deg,rgba(255,255,255,.78) 0%,rgba(255,255,255,.32) 42%,rgba(255,255,255,.2) 68%,rgba(255,255,255,.44) 100%);
+ --glass-fx:blur(6px) saturate(210%) brightness(1.08);
+ --glass-sh:inset 0 1.5px 0 rgba(255,255,255,.98),inset 0 -1.5px 0 rgba(255,255,255,.65),inset 1px 0 0 rgba(255,255,255,.5),inset -1px 0 0 rgba(255,255,255,.4),inset 0 12px 18px -12px rgba(255,255,255,.95),inset 0 -16px 22px -14px rgba(17,126,194,.2),0 0 0 .5px rgba(13,70,81,.14),0 1px 2px rgba(13,70,81,.14),0 14px 28px -14px rgba(13,70,81,.4);
+ --rim:linear-gradient(140deg,#fff,rgba(255,255,255,.35) 26%,rgba(255,255,255,0) 48%,rgba(160,215,240,.35) 72%,rgba(255,255,255,.95));
+ --recess:linear-gradient(180deg,rgba(13,70,81,.06),rgba(13,70,81,.025));--recess-sh:inset 0 2px 8px rgba(13,70,81,.1),inset 0 -1px 0 rgba(255,255,255,.8);
+ --bg:radial-gradient(42% 34% at 88% 4%,rgba(17,126,194,.42),rgba(17,126,194,0) 70%),radial-gradient(38% 32% at 6% 30%,rgba(117,192,68,.38),rgba(117,192,68,0) 70%),radial-gradient(40% 34% at 96% 62%,rgba(163,37,142,.2),rgba(163,37,142,0) 70%),radial-gradient(36% 30% at 12% 92%,rgba(17,126,194,.3),rgba(17,126,194,0) 70%),radial-gradient(30% 24% at 60% 100%,rgba(236,31,39,.12),rgba(236,31,39,0) 70%),linear-gradient(180deg,#F4FAFB,#E9F3F5);--base:#EEF6F8}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;
+ --pri:#7FD3E6;--pri-2:#5FB4F0;--ok:#A6E07F;--ink:#EAF6F8;--muted:#A3C0C6;--line:rgba(255,255,255,.1);
+ --panel:linear-gradient(180deg,rgba(12,48,58,.68),rgba(7,32,40,.72));--panel-edge:rgba(255,255,255,.14);
+ --panel-sh:inset 0 1px 0 rgba(255,255,255,.14),0 0 0 .5px rgba(0,0,0,.5),0 22px 44px -18px rgba(0,0,0,.8);
+ --glass:linear-gradient(180deg,rgba(255,255,255,.22) 0%,rgba(255,255,255,.07) 42%,rgba(255,255,255,.03) 68%,rgba(255,255,255,.11) 100%);
+ --glass-h:linear-gradient(180deg,rgba(255,255,255,.3) 0%,rgba(255,255,255,.1) 42%,rgba(255,255,255,.05) 68%,rgba(255,255,255,.15) 100%);
+ --glass-fx:blur(6px) saturate(200%) brightness(1.2);
+ --glass-sh:inset 0 1.5px 0 rgba(255,255,255,.55),inset 0 -1.5px 0 rgba(255,255,255,.2),inset 1px 0 0 rgba(255,255,255,.12),inset -1px 0 0 rgba(255,255,255,.08),inset 0 12px 18px -12px rgba(255,255,255,.35),inset 0 -16px 22px -14px rgba(95,180,240,.3),0 1px 1px rgba(0,0,0,.4),0 16px 32px -14px rgba(0,0,0,.75);
+ --rim:linear-gradient(140deg,rgba(255,255,255,.9),rgba(255,255,255,.18) 26%,rgba(255,255,255,0) 48%,rgba(160,215,240,.2) 72%,rgba(200,235,250,.75));
+ --recess:linear-gradient(180deg,rgba(0,0,0,.3),rgba(0,0,0,.14));--recess-sh:inset 0 3px 10px rgba(0,0,0,.45),inset 0 -1px 0 rgba(255,255,255,.08);
+ --bg:radial-gradient(42% 34% at 88% 4%,rgba(17,126,194,.5),rgba(17,126,194,0) 70%),radial-gradient(38% 32% at 6% 30%,rgba(117,192,68,.3),rgba(117,192,68,0) 70%),radial-gradient(40% 34% at 96% 62%,rgba(163,37,142,.3),rgba(163,37,142,0) 70%),radial-gradient(36% 30% at 12% 92%,rgba(17,126,194,.32),rgba(17,126,194,0) 70%),linear-gradient(180deg,#06232B,#04171D);--base:#05191F}}
+*{box-sizing:border-box;min-width:0}
+html{background:var(--base);-webkit-text-size-adjust:100%}
+body{margin:0;min-height:100vh;color:var(--ink);font:16px/1.5 -apple-system,BlinkMacSystemFont,"SF Pro Text","IBM Plex Sans Arabic","Segoe UI",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+[lang=ar] body,body:lang(ar){font-family:"IBM Plex Sans Arabic",-apple-system,system-ui,sans-serif}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:var(--bg)}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+.num{font-variant-numeric:tabular-nums;direction:ltr;unicode-bidi:isolate;white-space:nowrap}
+.ltr{direction:ltr;unicode-bidi:plaintext;text-align:start}
+[hidden]{display:none!important}
+
+/* glass control */
+.gl{position:relative;background:var(--glass);border:1px solid rgba(255,255,255,.4);box-shadow:var(--glass-sh);-webkit-backdrop-filter:var(--glass-fx);backdrop-filter:var(--glass-fx);transition:transform .34s cubic-bezier(.3,1.5,.5,1),background .2s;-webkit-tap-highlight-color:transparent}
+.gl::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1.2px;pointer-events:none;background:var(--rim);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0)}
+.gl::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .35s;background:radial-gradient(circle at var(--mx,50%) var(--my,50%),rgba(255,255,255,.45),rgba(255,255,255,.12) 30%,rgba(255,255,255,0) 55%)}
+button.gl:hover{background:var(--glass-h)}
+button.gl:active{transform:scale(1.05)}
+button.gl:active::after{opacity:1;transition:opacity .05s}
+
+/* header */
+.hd{position:sticky;top:0;z-index:20;margin:10px 10px 0;border-radius:22px;padding:14px 18px 16px;color:#fff;border:1px solid rgba(255,255,255,.28);
+ -webkit-backdrop-filter:blur(18px) saturate(170%);backdrop-filter:blur(18px) saturate(170%);
+ background:linear-gradient(90deg,#EC1F27 0 25%,#A3258E 25% 50%,#117EC2 50% 75%,#75C044 75%) bottom/100% 3px no-repeat,radial-gradient(55% 120% at 90% 0%,rgba(17,126,194,.75),rgba(17,126,194,0) 70%),radial-gradient(45% 130% at 4% 100%,rgba(117,192,68,.45),rgba(117,192,68,0) 70%),linear-gradient(180deg,rgba(17,90,104,.95),rgba(13,70,81,.97));
+ box-shadow:inset 0 1px 0 rgba(255,255,255,.4),0 18px 40px -16px rgba(13,70,81,.6)}
+.hd .row{max-width:1240px;margin:0 auto;display:flex;align-items:center;gap:14px}
+.hd h1{margin:0;font-size:1.5rem;line-height:1.1;letter-spacing:-.01em;direction:ltr;unicode-bidi:isolate}
+.hd p{margin:3px 0 0;font-size:.88rem;color:rgba(255,255,255,.86)}
+.hd .tt{flex:1}
+#lang{flex:none;display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 16px;border-radius:999px;color:#fff;font-weight:600;font-size:.9rem;border:1px solid rgba(255,255,255,.3);
+ background:linear-gradient(180deg,rgba(255,255,255,.26),rgba(255,255,255,.06) 45%,rgba(255,255,255,.14));
+ box-shadow:inset 0 1.5px 0 rgba(255,255,255,.6),inset 0 -1.5px 0 rgba(255,255,255,.2),0 10px 22px -10px rgba(0,20,25,.7)}
+
+/* layout */
+main{max-width:1240px;margin:0 auto;padding:14px 10px 30px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;align-items:start}
+.pn{background:var(--panel);border:1px solid var(--panel-edge);box-shadow:var(--panel-sh);border-radius:24px;padding:18px}
+@media (max-width:820px){main{grid-template-columns:minmax(0,1fr)}}
+
+/* search */
+.sbox{display:flex;align-items:center;gap:8px;border-radius:18px;padding:4px 6px 4px 14px;background:linear-gradient(180deg,rgba(255,255,255,.96),rgba(240,249,252,.9));border:1px solid #fff;
+ box-shadow:inset 0 1.5px 0 #fff,inset 0 2px 6px -2px rgba(13,70,81,.12),0 10px 24px -12px rgba(13,70,81,.45)}
+[dir=rtl] .sbox{padding:4px 14px 4px 6px}
+.sbox:focus-within{box-shadow:inset 0 1.5px 0 #fff,0 0 0 3px rgba(117,192,68,.7),0 10px 24px -12px rgba(13,70,81,.45)}
+.sbox svg{flex:none;width:22px;height:22px;color:#0D4651}
+#q{flex:1;border:0;background:none;outline:none;font-size:1.15rem;padding:12px 2px;color:#0B2E36}
+#q::placeholder{color:#6C868C}
+#q::-webkit-search-cancel-button{display:none}
+#clr{flex:none;width:38px;height:38px;border-radius:50%;border:0;background:rgba(13,70,81,.08);color:#0D4651;font-size:1.2rem;line-height:1}
+.res{margin-top:10px;border-radius:18px;overflow:hidden;background:var(--recess);box-shadow:var(--recess-sh);max-height:52vh;overflow-y:auto;overscroll-behavior:contain}
+.res h4{margin:0;padding:10px 14px 4px;font-size:.74rem;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
+.ri{display:flex;align-items:center;gap:10px;width:100%;text-align:start;padding:11px 14px;border:0;border-top:1px solid var(--line);background:none}
+.ri:first-of-type{border-top:0}
+.ri:hover{background:rgba(17,126,194,.07)}
+.ri .nm{flex:1}
+.ri b{display:block;font-weight:600;font-size:.97rem;line-height:1.3}
+.ri small{color:var(--muted);font-size:.78rem}
+.ri .pt{font-weight:700;font-size:.9rem;color:var(--pri-2)}
+.ri .pt.pk{color:var(--ok);font-weight:600;font-size:.78rem}
+.ri .ck{flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-weight:700;border:1.5px solid rgba(17,126,194,.45);color:var(--pri-2)}
+.ri.on .ck{background:linear-gradient(180deg,#3FA0E0,#117EC2);border-color:transparent;color:#fff}
+.none{padding:18px;text-align:center;color:var(--muted)}
+
+/* selected tests */
+.selh{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:16px 2px 10px}
+.selh h2{margin:0;font-size:1.05rem}
+.selh h2 span{color:var(--muted);font-weight:500;font-size:.9rem}
+#reset{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 14px;border-radius:999px;color:var(--pri);font-weight:700;font-size:.86rem}
+#reset svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2.3;stroke-linecap:round;stroke-linejoin:round}
+[dir=rtl] #reset svg{transform:scaleX(-1)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 6px 0 14px;border-radius:999px;font-size:.92rem;font-weight:600}
+[dir=rtl] .chip{padding:0 14px 0 6px}
+.chip .x{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:rgba(13,70,81,.08);font-size:1rem;color:var(--muted)}
+.chip.cash{border-style:dashed}
+.chip .ct{font-size:.72rem;color:var(--muted);font-weight:500}
+.empty{color:var(--muted);font-size:.95rem;margin:2px 2px 0}
+.sug{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.sug button{min-height:38px;padding:0 14px;border-radius:999px;font-size:.88rem;font-weight:600;color:var(--pri)}
+
+/* answer */
+.ans{position:sticky;top:110px}
+@media (max-width:820px){.ans{position:static}}
+.idle{text-align:center;padding:34px 12px;color:var(--muted)}
+.idle .ic{width:64px;height:64px;margin:0 auto 12px;border-radius:20px;display:grid;place-items:center}
+.idle .ic svg{width:30px;height:30px;stroke:var(--pri-2);fill:none;stroke-width:2;stroke-linecap:round}
+.idle b{display:block;color:var(--ink);font-size:1.08rem;margin-bottom:4px}
+.eyebrow{display:inline-flex;align-items:center;gap:6px;font-size:.78rem;font-weight:700;letter-spacing:.03em;color:var(--ok);padding:4px 12px;border-radius:999px;background:linear-gradient(180deg,rgba(140,208,92,.35),rgba(117,192,68,.18));box-shadow:inset 0 1px 0 rgba(255,255,255,.7)}
+.ttl{margin:10px 0 2px;font-size:1.3rem;line-height:1.25}
+.sub{color:var(--muted);font-size:.88rem}
+.price{display:flex;align-items:baseline;gap:8px;margin:12px 0 4px}
+.price b{font-size:2.6rem;line-height:1;letter-spacing:-.02em;color:var(--pri)}
+.price span{font-size:1rem;font-weight:600;color:var(--muted)}
+.save{display:inline-block;margin-top:4px;font-weight:700;font-size:.9rem;color:#fff;padding:5px 12px;border-radius:999px;background:linear-gradient(180deg,#8FD062,#5FAE34);box-shadow:inset 0 1px 0 rgba(255,255,255,.6),0 6px 14px -6px rgba(95,174,52,.7)}
+.badges{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.badges span{font-size:.78rem;font-weight:600;padding:3px 10px;border-radius:999px;background:rgba(17,126,194,.1);color:var(--pri)}
+.badges .fs{background:rgba(236,31,39,.09);color:#B3141B}
+.lines{margin:14px 0 0;padding:4px 0;list-style:none;border-radius:16px;background:var(--recess);box-shadow:var(--recess-sh)}
+.lines li{display:flex;justify-content:space-between;gap:12px;padding:8px 14px;font-size:.92rem}
+.lines li+li{border-top:1px solid var(--line)}
+.lines .hd2{font-weight:700}
+.lines .tg{font-size:.7rem;font-weight:700;padding:1px 8px;border-radius:999px;margin-inline-start:6px;vertical-align:1px}
+.tg.p{background:rgba(13,70,81,.1);color:var(--pri)}.tg.m{background:rgba(17,126,194,.12);color:var(--pri-2)}.tg.c{background:rgba(163,37,142,.1);color:#8A1F78}
+.lines .in{color:var(--muted);font-size:.84rem;padding-top:2px}
+.lines .dc{color:var(--ok);font-weight:600}
+.bonus{margin-top:10px;width:100%;text-align:start;border:0;background:none;color:var(--pri-2);font-weight:600;font-size:.9rem;padding:4px 2px}
+.blist{display:flex;flex-wrap:wrap;gap:5px;margin-top:6px}
+.blist span{font-size:.76rem;padding:2px 9px;border-radius:999px;background:rgba(13,70,81,.07);direction:ltr}
+.blist span.me{background:rgba(117,192,68,.28);font-weight:700}
+.code{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:14px;padding:10px 14px;border-radius:16px;font-size:.9rem}
+.code b{direction:ltr;unicode-bidi:isolate}
+.sw{flex:none;width:50px;height:30px;border-radius:999px;border:0;padding:0;background:rgba(120,140,145,.35);position:relative;transition:background .25s}
+.sw::after{content:"";position:absolute;top:3px;inset-inline-start:3px;width:24px;height:24px;border-radius:50%;background:#fff;box-shadow:0 2px 6px rgba(0,0,0,.3);transition:inset-inline-start .25s cubic-bezier(.3,1.4,.5,1)}
+.sw[aria-checked=true]{background:#5FAE34}
+.sw[aria-checked=true]::after{inset-inline-start:23px}
+.act{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+.act button{min-height:48px;border-radius:16px;font-weight:700;font-size:.95rem;display:inline-flex;align-items:center;justify-content:center;gap:8px}
+.act .pr{color:#fff;border:1px solid rgba(180,225,250,.6);text-shadow:0 1px 1px rgba(0,0,0,.25);
+ background:radial-gradient(130% 80% at 50% -30%,rgba(255,255,255,.5),rgba(255,255,255,0) 55%),linear-gradient(180deg,rgba(17,126,194,.9),rgba(13,70,81,.92));box-shadow:var(--glass-sh),0 0 22px -8px rgba(17,126,194,.7)}
+.act .wa{color:#1E5A10}
+.act svg{width:18px;height:18px}
+.alts{margin-top:16px}
+.alts h3{margin:0 2px 8px;font-size:.86rem;color:var(--muted);font-weight:600}
+.alt{display:flex;align-items:center;gap:10px;width:100%;text-align:start;padding:10px 14px;border-radius:16px;margin-bottom:8px}
+.alt .nm{flex:1}
+.alt b{display:block;font-size:.92rem;font-weight:600;line-height:1.3}
+.alt small{color:var(--muted);font-size:.78rem}
+.alt .tp{font-weight:700;color:var(--pri)}
+.alt .df{display:block;font-size:.74rem;color:var(--muted);text-align:end}
+.alt.on{background:radial-gradient(130% 80% at 50% -30%,rgba(255,255,255,.5),rgba(255,255,255,0) 55%),linear-gradient(180deg,rgba(17,126,194,.2),rgba(17,126,194,.08));border-color:rgba(17,126,194,.45)}
+.back{border:0;background:none;color:var(--pri-2);font-weight:700;padding:0;margin-bottom:8px;font-size:.88rem}
+.foot{max-width:1240px;margin:0 auto;padding:0 18px 30px;font-size:.78rem;color:var(--muted);text-align:center}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,30px);opacity:0;z-index:40;padding:10px 18px;border-radius:999px;font-weight:700;color:#fff;background:rgba(13,70,81,.92);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);transition:.35s cubic-bezier(.3,1.4,.5,1);pointer-events:none}
+.toast.on{transform:translate(-50%,0);opacity:1}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
+@media (prefers-reduced-transparency:reduce){.gl{background:#fff;-webkit-backdrop-filter:none;backdrop-filter:none}}
+@media (min-width:821px) and (max-height:820px){.price b{font-size:2.2rem}.pn{padding:16px}.hd{padding:10px 18px 12px}.hd p{display:none}.ans{top:84px}}
+</style>
+</head>
+<body>
+<header class="hd"><div class="row">
+ <div class="tt"><h1>Mix &amp; Match</h1><p data-t="tag"></p></div>
+ <button id="lang" type="button"></button>
+</div></header>
+
+<main>
+ <section class="pn" aria-label="Tests">
+  <label class="sbox" for="q">
+   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+   <input id="q" type="search" autocomplete="off" dir="auto" enterkeyhint="search">
+   <button id="clr" type="button" aria-label="Clear" hidden>×</button>
+  </label>
+  <div class="res" id="res" hidden></div>
+  <div class="selh"><h2><span data-t="sel"></span> <span id="cnt"></span></h2>
+   <button id="reset" class="gl" type="button" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.35-5.65"/><path d="M4 4v4.5h4.5"/></svg><span data-t="rst"></span></button></div>
+  <div class="chips" id="chips"></div>
+  <p class="empty" id="empty"></p>
+  <div class="sug" id="sug"></div>
+ </section>
+ <section class="pn ans" id="ans" aria-live="polite"></section>
+</main>
+<p class="foot" data-t="foot"></p>
+<div class="toast" id="toast" role="status"></div>
+
+<script type="application/json" id="data">{"t":["ABO GROUP & Rh.","AFP","Albumin","Aldosterone in Urine","Alkaline Phosphatase","Amylase (Pancreatic)","ANA","Anti CCP","Anti Mullerian Hormone (AMH)","Anti-Tissue Glutaminase IgA","Apolipoprotein A1","Apolipoprotein B","AST","B.HCG (Quantitative)","Bilirubin Direct","Bilirubin Total","BL. Chloride","Blood Urea","C-Peptide","C-Reactive Protein (CRP) High Sensitivity","CA 125 (Carcinoma Antigen)","CA 15.3 (Carcinoma Antigen)","CA 19.9 (Carcinoma Antigen)","Calcium","Calprotectin","CBC With Diff.","CEA","Cholesterol","CK Total","Coagulation profile PT INR PTT","Cortisol (AM)","Cortisol (PM)","CPK MB (CK.MB)","Creatinine","CRP","D-Dimer","DHEA-S","ESR","Estimated Glomerular Filtration Rate (eGFR) Profile","Estradiol","FBS","Fecal Immunochemical Test (FIT)","Ferritin","Folic Acid","Free PSA","Free Testosterone","FSH","G6PD","Gamma GT","Glucose Tolerance Test 100gm","Growth Hormone","H. Pylori Antigen in Stool","H. Pylori Screening","HAV IgM","HBs Antibody","HDL-Cholesterol","Hemoglobin A1C Profile","Hepatitis B Surface Antigen (HBsAg)","Hepatitis C Antibody (HCV Ab)","Herpes Virus (HSV) I IgG","Herpes Virus (HSV) I IgM","HIV","Homa-IR","Homocysteine","IgE","IgG","Insulin","Insulin (Fasting)","Insulin-Like Growth Factor (Somatomedin)","Ionized Calcium","Iron","Lactate Dehydrogenase (LDH)","LDL","LH","Lipid Profile","Lipoprotein (a)","Liver Function Test (LFT)","Magnesium","Microalbumin/Creatinine Ratio Profile","Non-Invasive Prenatal Testing (NIPT)","Occult Blood in Stool","Parathyroid Hormone (PTH)","Phosphorus","Potassium","Pregnancy Test","pro-PNP","Progesterone","Prolactin","Radio Allergo Sorbent Test (RAST)","Random Blood Sugar","RAST Inhalation","Renal Profile","Rheumatoid Factor","Rubella IgG Antibody","S.Calcitonin","S.Lipase","Semen Analysis","SGPT (ALT)","SHBG (Sex Hormone Binding Globulin)","Sickle Cell","Sodium","Stool Analysis","Stool C/S","Syphilis Abs","T3 Free","T4 Free","Testosterone Total","TIBC (Fe)","Total Lipids (Cholesterol, Triglycerides, HDL, LDL)","Total Proteins","Total PSA","Toxoplasma IgG","Toxoplasma IgM","Triglyceride","Troponin I","Troponin T Test","TSH","Urea Breath Test","Urea Clearance","Uric Acid","Urine Analysis","Urine Culture","VDRL.PRT","Vitamin B1 (Thiamin)","Vitamin B12","Vitamin B2 (Riboflavin)","Vitamin B3 (Nicotinamide)","Vitamin B6 (Pyridoxal Phosphate)","Vitamin C (Ascorbic Acid)","Vitamin D","Vitamin K1 (Phylloquinone)","Zinc"],"g":[0,11,4,6,4,4,8,8,6,8,3,3,4,10,4,4,1,5,6,8,11,11,11,1,12,0,11,3,3,0,6,6,3,5,8,0,6,0,5,6,2,12,0,1,7,6,6,0,4,2,6,9,9,9,9,3,2,9,9,9,9,9,2,0,8,8,6,6,6,1,0,3,3,6,3,3,4,1,5,10,12,6,1,1,10,3,6,6,8,2,8,5,8,9,6,4,12,4,6,0,1,12,12,9,6,6,6,0,3,4,7,9,9,3,3,3,6,9,5,5,5,5,9,1,1,1,1,1,1,1,1,1],"pr":[70,305,70,330,null,112.5,305,285,500,450,null,null,70,250,85,85,null,null,345,90,460,460,450,75,465,93,305,null,80,220,200,200,80,85,null,282.5,490,null,175,200,65,225,106.95,250,null,150,130,465,90,200,280,112.5,150,250,250,null,93,150,150,230,245,150,250,485,305,305,280,280,450,100,85,null,85,120,null,385,null,100,200,null,75,200,100,75,50,350,200,150,null,85,550,null,106,172.5,888,140,120,70,200,138,null,70,250,370,120,120,null,null,293,null,270,200,200,null,null,200,120,null,75,75,75,200,126.5,600,193,445,500,700,730,null,540,393],"pk":[{"a":"باقة تحاليل العناية بالشعر والبشرة والأظافر","e":"Hair, Skin & Nail Care Tests Package","p":349,"c":1,"h":1,"f":"","t":[25,42,116,129,131]},{"a":"باقة صحة العناية المتكاملة بالقلب","e":"Advanced Heart Wellness Package","p":699,"c":1,"h":0,"f":"","t":[10,11,32,74,75,91,114]},{"a":"باقة صحة البروستاتا والكلى","e":"Advanced Urology Screening Package","p":399,"c":1,"h":0,"f":"","t":[44,87,91,106,110,120]},{"a":"باقة صحة العظام والمفاصل","e":"Bone & Joints Health Package","p":299,"c":1,"h":1,"f":"","t":[23,34,37,77,92,119,124,129]},{"a":"باقة تحاليل متابعة الأمراض المزمنة","e":"Chronic Diseases Tests Package","p":333,"c":1,"h":1,"f":"","t":[12,17,23,25,33,34,37,42,56,74,89,116,119,120,129]},{"a":"باقة التحاليل الصحية للرجال التنفيذيين","e":"Executive Men's Health Test Package","p":1199,"c":1,"h":1,"f":"صيام 10-12 ساعة (مسموح بالماء)","t":[2,4,10,11,12,14,15,16,17,23,25,27,28,29,33,34,37,38,42,43,44,48,55,56,62,64,69,70,71,72,75,77,78,81,82,83,89,92,97,100,104,105,106,107,109,110,113,116,119,120,124,129,131]},{"a":"باقة التحاليل الصحية للنساء التنفيذيات","e":"Executive Women's Health Test Package","p":1199,"c":1,"h":1,"f":"صيام 10-12 ساعة (مسموح بالماء)","t":[2,4,10,11,12,14,15,17,23,25,27,28,29,33,34,37,38,39,42,43,48,55,56,62,64,69,70,71,72,73,75,77,78,81,82,83,87,89,92,97,100,104,105,106,107,109,113,116,119,120,124,129,131]},{"a":"باقة الاطمئنان على صحة الجنين","e":"Non-Invasive Prenatal Testing (NIPT) Package","p":1099,"c":1,"h":0,"f":"","t":[79]},{"a":"باقة متابعة الحمل للثلث الأول","e":"Pregnancy Package (First Trimester)","p":1499,"c":1,"h":0,"f":"","t":[0,23,25,42,56,57,58,79,89,104,105,116,124,129]},{"a":"باقة متابعة الحمل للثلث الثاني","e":"Pregnancy Package (Second Trimester)","p":399,"c":1,"h":0,"f":"","t":[25,42,49,70,89,120]},{"a":"باقة متابعة الحمل للثلث الثالث","e":"Pregnancy Package (Third Trimester)","p":399,"c":1,"h":0,"f":"","t":[12,25,33,42,49,70,89,97,120]},{"a":"باقة تحاليل جرثومة المعدة","e":"Urea Breath Test Package","p":349,"c":1,"h":0,"f":"صيام 4 ساعات","t":[117]},{"a":"باقة اختبار حساسية الطعام","e":"Wellness Card Food Sensitivity","p":499,"c":1,"h":1,"f":"","t":[88]},{"a":"باقة الصحة للإقلاع عن التدخين","e":"Wellness Card Smoking Cessation","p":399,"c":1,"h":0,"f":"","t":[25]},{"a":"باقة صحة الهرمونات الشاملة للمرأة","e":"Women's Hormonal Health Package","p":399,"c":1,"h":0,"f":"","t":[39,46,56,62,73,87,104,105,106,116]},{"a":"باقة تحليل نسبة فيتامين د","e":"Vitamin D Test Package","p":169,"c":1,"h":1,"f":"","t":[129]},{"a":"باقة التحاليل الأساسية","e":"Basic Lab Tests Package","p":222,"c":1,"h":1,"f":"","t":[12,25,27,33,56,89,119]},{"a":"باقة تحاليل المعادن والفيتامينات","e":"Minerals & Vitamins Tests Package","p":299,"c":1,"h":1,"f":"","t":[23,70,77,83,100,119,124,129]},{"a":"باقة تحاليل متابعة علاج حب الشباب","e":"Acne Treatment Lab Tests Package","p":299,"c":1,"h":1,"f":"","t":[25,27,48,76,113]},{"a":"باقة تحاليل شاملة لصحة الرجل","e":"Men's Health Tests Package","p":599,"c":1,"h":1,"f":"","t":[12,17,25,27,33,42,56,87,89,106,110,116,119,129]},{"a":"باقة تحاليل قبل استخدام إبر التخسيس","e":"Pre-Slimming Tests Package","p":299,"c":1,"h":1,"f":"","t":[12,25,33,42,56,70,116,129]},{"a":"باقة تحاليل متابعة صحة طفلك","e":"Child's Health Tests Package","p":399,"c":1,"h":1,"f":"","t":[12,23,25,33,42,70,77,82,89,116,129]},{"a":"باقة تحاليل شاملة لصحة المرأة","e":"Women's Health Tests Package","p":399,"c":1,"h":1,"f":"","t":[12,23,25,27,33,42,56,87,116,119,129]},{"a":"باقة تحاليل شاملة للرجال والنساء فوق سن الأربعين","e":"Age 40+ Health Tests Package","p":499,"c":1,"h":1,"f":"صيام 10-12 ساعة (مسموح بالماء)","t":[16,17,23,25,33,34,37,42,56,70,74,76,77,83,89,100,104,105,116,119,120,124,129]}],"x":[["24 HOURS CALCIUM",120.0],["24 HOURS PHOSPHORUS",120.0],["24 HOURS URIC ACID (URINE)",120.0],["24 HOURS URINE PROTIEN",120.0],["2HOURS Blood Glucose ( PP )",60.0],["URINE DIPSTICK",30.0],["ACID PHOSPHTASE",260.0],["ALBUMIN IN URINE",65.0],["AMMONIA",219.0],["B-J PROTEINS",80.0],["BILIRUBIN IN URINE",65.0],["BL. BICARBONATE",110.0],["BODY FLUIDS",260.0],["CPK",80.0],["CREATINE CLEARANCE",300.0],["DRUG ABUSE SCREEN TEST (URINE)",325.0],["FIBRINOGEN",250.0],["GGT",80.0],["GLOBULIN",80.0],["GLUCOSE TOLERENCE TEST(GTT)",200.0],["HDL",65.0],["LDH ISO-ENZYMES",500.0],["MICRO ALBUMIN 24 HRS.",200.0],["MICRO ALBUMIN URINE",200.0],["PROT. ELECT. PHOR.",600.0],["PROTEIN IN URINE",65.0],["RANDOM BL. SUGAR",65.0],["SEMEN FRUCTOSE",150.0],["SERUM FERRITIN",93.0],["SGOT",70.0],["SGPT",70.0],["TOTAL LIPIDS",293.0],["TRIGLYCYRIDES",75.0],["VMA URINE (QUINTITATIVE)",600.0],["Acetone (Whole Blood)",900.0],["ACETYLCHOLINE RECEPTOR ABS( SO )",1050.0],["Acetylcholinesterase",510.0],["Albumin / Creatinine Ratio",200.0],["ALBUMIN GLOBULIN RATIO PROFILE",290.0],["Aldolase",325.0],["ALDOSTERONE( SO )",305.0],["Alpha hydroxy buteric Dehydrogenase",265.0],["Alpha Interferon Abs",810.0],["Alpha Thalassemia Gene. HBA Deletion/Mutation Panel",6900.0],["ALPHA1 ANTITRYPSIN",219.0],["Alpha-1 Antitrypsin Phenotyping",219.0],["Alpha-2 Macroglobulin",260.0],["Aluminum in plasma",400.0],["Amikacin",340.0],["AMINO ACID (QUANTITATIVE)PLASMA( SO )",780.0],["AMINO ACID QUANTITATIVE/URINE( SO )",980.0],["ANGIOTENSINOGEN CONVERTING ENZYME( SO )",660.0],["Apolipoprotein B (APOB) R3500Q (c.9775G>A) Mutation by PCR",1860.0],["Arsenic in serum/plasma",756.0],["Autism Spectrum Disorders (EN2. MECP2. NLGN3. NLGN4X. PDE8B.",265.0],["Barium",780.0],["BETA 2 MICROGLOBULIN",440.0],["BILE ACIDS TOTAL",370.0],["BLOOD GASES ARTERIAL",325.0],["BLOOD SUGAR (GLUCOMETER) F-UP",25.0],["BRAIN NATRIURETIC PEPTIDE (BNP)",465.0],["CARBAMAZEPINE TEGRETOL",330.0],["Carboxy- Haemoglobin",275.0],["Carnitine - Total and Free",610.0],["Carotene",440.0],["Catecholamines in Urine (Adrenaline. Noradrenaline & Dopamin",650.0],["Catecholammines in Plasma (Adrenaline. Noradrenaline & Dopam",540.0],["Cerebrospinal Fluid (CSF) Examination",365.0],["Ceruloplasmin",330.0],["Cholinesterase. Plasma",265.0],["Chromium in Blood",500.0],["CHROMOGRANIN A(SO)",840.0],["Chromosomal Analysis. Constitutional Mosaicism. Peripheral B",1725.0],["Chromosome Analysis (Prenatal) Amniotic Fluid",1900.0],["COPPER (SERUM)(SO)",440.0],["Copper in Urine",440.0],["CREATININE (RANDOM URINE)",65.0],["Cyanide In blood",530.0],["CYCLOSPORINE (SANDIMMUNE)",650.0],["Cystatin-C",400.0],["Cystine. Quantitative. Random Urine",690.0],["DIGOXIN (LANOXIN)",490.0],["Erythropoietin (EPO)",460.0],["Erythropoietin Abs",710.0],["Fatty Acid with very long chain (C22 to C26)",1300.0],["Folic Acid in Erythrocyte",350.0],["Gastrin",420.0],["Gentamycin (Peak)",365.0],["Gentamycin (Trough)",365.0],["GLUCAGON STIMULATION TEST AFTER 120 MINUTES",800.0],["GLUCAGON STIMULATION TEST AFTER 150 MINUTES",800.0],["GLUCAGON STIMULATION TEST AFTER 180 MINUTES",800.0],["GLUCAGON STIMULATION TEST AFTER 60 MINUTES",800.0],["GLUCAGON STIMULATION TEST AFTER 90 MINUTES",800.0],["GLUCAGON STIMULATION TEST BASAL",800.0],["Glucose Challenge test 50g (1st hour)",100.0],["Glucose Tolerance Test (GTT - Non Pregnant)",200.0],["Glucose tolerance test 100g (FBS-1st hour-2nd hour-3rd hour)",200.0],["Glucose tolerance test 75g (FBS-2nd hour)",150.0],["HAPTOGLOBIN",250.0],["Homocysteine in Urine",265.0],["Homovanillic Acid (HVA)",320.0],["Human Placental Lactogen",660.0],["Hydroxyproline. LC/MS. Plasma",320.0],["INSULIN-LIKE GROWTH FACTOR- 1(SOMATOMEDIN)",450.0],["LACTIC ACID",165.0],["Lead in Blood",600.0],["Lead in Urine",440.0],["Lithium (Li)",330.0],["Mercury in serum/ plasma",730.0],["METANEPHRINE + NORMETANEPHRINE (URINE)( SO )",820.0],["METANEPHRINE FREE + NORMETANEPHRINE FREE( SO )",585.0],["Methadone in Urine",700.0],["MICROALBUMIN/CREATININE RATIO",200.0],["Myoglobin in serum (quantitative)",610.0],["Myoglobin in urine",440.0],["Porphobilinogen",250.0],["Porphyrins in Urine",1460.0],["Prealbumin",330.0],["PROCALCITONIN",660.0],["Procollagen III Peptide",485.0],["Proinsulin",660.0],["PROTEIN/CREATININE RATIO",200.0],["SERUM OSMOLALITY",330.0],["THYROGLOBULIN",440.0],["THYROGLOBULIN ANTIBODIES SO",520.0],["THYROID FUNCTION (TSH+FT3+FT4)",193.0],["THYROID MICROSOMAL ANTIBODIES ANTI TPO( SO )",465.0],["Thyroid Stimulating Immunoglobulin (TSI)",530.0],["Thyroxine Binding Globulin (TBG)",440.0],["Topiramate (Topamax)",995.0],["Transferitin",250.0],["TSH RECEPTOR ANTIBODIES (SO )",530.0],["UIBC (UNSATURATED IRON BINDING CAPACITY)",175.0],["VITAMIN A (RETINOL)( SO )",425.0],["VITAMIN B6 (PYRIDOXAL PHOSPHATE)( SO )",780.0],["Zinc in Urine",600.0],["CTNI",200.0],["CG4+",350.0],["EG7+",350.0],["CK MB",200.0],["TRYPTASE",1400.0],["Chem8+",350.0],["JAK 2 Mutation",2000.0],["JAK 2 EXON 12 Mutation",3000.0],["BCR/ABL Mutation",3000.0],["MPL Muttion",1300.0],["Calreticulin Mutation",4000.0],["Pre-Employment Checkup 'LFT,Renal,HBA1C'",1000.0],["BUN,CA,CREA,RBS,ALT,TRIG,UA",730.0],["T.CHOL,TRIGLYCE,LDL,HDL",270.0],["T. Cholesterol , TRIGLYCYRIDES",140.0],["Calcium, Phosphorus",175.0],["AST, ALT (Liver Functions)",140.0],["DEPAKIN",300.0],["Uric Acid, TRIGL, RBS, T.CHOL",280.0],["INSULIN (2H PP)",280.0],["Diamine Oxidase (DAO)",1500.0],["ANTI-TISSUE GLUTAMINASE IGG",450.0],["CREATININE CLEARANCE PROFILE",250.0],["24HR URINE NA",250.0],["ELECTROLYTES (NA, K, C1) SERUM",220.0],["OSMOLARITY",200.0],["TOTAL IRON BINDING CAPACITY (TIBC)",150.0],["HDL, ALT, RBS, T.CHOL, CREA, TRIG",565.0],["ABSOLUTE EOSINOPHIL COUNT",150.0],["APTT",160.0],["BLEEDING TIME B.T.",45.0],["BLOOD TRANSFUSSION W/BLOOD GROUP & CROSS MATCHING",1200.0],["BONE MARROW EXAMINATION",1520.0],["COAGULATION TIME C.T.",45.0],["COOMB INDIRECT",140.0],["COOMBS DIRECT",140.0],["FILM FOR MALARIA",100.0],["HB%",50.0],["HT",150.0],["OSMOTIC FRAGILITY",250.0],["PERIPHERAL SMEAR",100.0],["PLATELET COUNT",75.0],["PROTHROMBINE TIME (PLS. USE CODE # 4245)",100.0],["PT",100.0],["RETICULOCYTES COUNT",80.0],["SICKLE CELLS",120.0],["alkali denaturation test",115.0],["ANTI THROMBIN III",250.0],["ANTIBODY SCREEN",250.0],["ANTICARDIOLIPIN IGGIGM ANTIPHOSPHOLIPIDS ANTIBODY",610.0],["Beta Thalassemia Gene. HBB Mutation/Deletion Panel",4230.0],["BLOOD FILM FOR FILARIA",100.0],["Cell Surface Markers by Flow Cytometry (1 Marker)",305.0],["CROSS MATCHING",160.0],["prot",370.0],["Factor IX activity",370.0],["Factor V (F5) R2 (A4070G - H1299R) Mutation Detection by PCR",1260.0],["FACTOR V LEIDEN MUTATION (G1691A)",1130.0],["Factor VII",370.0],["FACTOR VIII ASSAY",440.0],["FACTOR VIII ASSOCIATED ANTIGEN (VON WILLEBRAND FACTOR)( SO )",600.0],["FACTOR VIII RISTOCETIN COFACTOR( SO )",370.0],["Factor X Activity",370.0],["Factor XI",370.0],["Factor XII",370.0],["Factor XIII",1050.0],["Factor XIII V34L Mutation Analysis by PCR",1860.0],["Leukemia/ Lymphoma Phenotyping (Comprehensive panel)",9265.0],["Paroxysmal nocturnal hemoglobinuria (PNH) with FLAER",1695.0],["Partial Thromboplastin Time (PTT)",90.0],["PROTEIN C",765.0],["Protein C Activity",570.0],["Protein S Activity",570.0],["PROTEIN S.",910.0],["Von Willibrand factor Antigen",600.0],["Warfarin",520.0],["PT/INR",150.0],["CBC with Diff & ABO Group & RH",170.0],["Reducing substance in stool",150.0],["Group B strept screening",120.0],["PROTHROMBINE TIME (PT)",120.0],["17 KETOSTEROIDS",275.0],["ACTH",345.0],["B.HCG (QUINTITATIVE)",250.0],["CORTISOL (URINE)",200.0],["GROWTH HARMONE",280.0],["L.H.",120.0],["PREGNANCY TEST(BLOOD) S. HCG",50.0],["PROGESTEROL",280.0],["T3",120.0],["T4",120.0],["TESTOSTERONE",270.0],["PSA",385.0],["FREE/TOTAL PSA RATIO",610.0],["11-Desoxycortisol",650.0],["17-ALPHA-OH PROGESTERONE",280.0],["17-Hydroxy-Pregnenolone",930.0],["21 Hydroxylase Abs",465.0],["25 - Hydroxy Vitamin D (250HD)",500.0],["5-Hydroxy-Indoleacetic Acid (5-HIAA)",325.0],["Corticosterone",200.0],["CORTISOL ( RANDOM )",200.0],["CORTISOL IN 24 HOUR URINE",150.0],["ESTROGEN RECEPTORS",610.0],["Estrone",200.0],["GROWTH HORMONE PROVOCATION TEST",305.0],["Growth Hormone Suppression Test",390.0],["PARATHYROID/BONE PROFILE",650.0],["C-PEPTIDE (FASTING)",345.0],["C-PEPTIDE (2H PP)",345.0],["Ferritien, Vit D, TSH",640.0],["(TSH, T4, T4)",360.0],["LH, FSH, TSH, PROL, PROG",790.0],["ANTI MULLIRIAN HORMONE",500.0],["VITD,TSH",520.0],["AFB C/S FOR SPUTUM",285.0],["ANY SPECIMEN C/S",200.0],["ANY SPECIMEN MICROSCOPY",150.0],["BLOOD C/S",300.0],["BODY FLUIDS C/S",250.0],["BREAST DISCHARGE (G/S)",100.0],["BREAST DISCHARGE C/S",200.0],["COMPLETE URINE ANALYSIS",75.0],["CORNEAL SWAB C/S",200.0],["CSF ANALYSIS",285.0],["EAR DISCHARGE FOR FUNGUS",285.0],["FUNGUS C/S",285.0],["MICROSCOPY EX. FOR URINE",65.0],["OCULT BLOOD IN STOOL",75.0],["PROSTATIC DISCHARGE (G/S)",80.0],["PROSTATIC DISCHARGE C/S",200.0],["PUS C/S",200.0],["PUS SMEAR AFB STAINING",100.0],["PUS SMEAR GRAM STAINING",120.0],["SEMEN C/S",200.0],["SKIN SCRAPPING FOR FUNGUS",285.0],["SKIN SMEAR AFB STAINING",150.0],["SKIN SMEAR FOR LEISHMANIASIS",330.0],["SPUTUM AFB STAINING",100.0],["SPUTUM C/S",200.0],["SPUTUM GRAM STAINING",150.0],["STONE ANALYSIS",250.0],["SUGAR IN URINE",30.0],["THROAT SWAB C/S",200.0],["TZANCK SMEAR",125.0],["URETHREAL SMEAR GRAM STAINING",100.0],["URETHREAL SMEAR MICROSCOPY",120.0],["URINE AFB STAINING",100.0],["URINE FOR AFB CULTURE",250.0],["VAGINAL SMEAR MICROSCOPY",100.0],["VAGINAL / CERBVICAL SMEAR GRAM STAINING",100.0],["VAGINAL DISCHARGE/PCT",80.0],["VAGINAL SWABC/S",200.0],["VMA SPOT TEST",780.0],["Fungal Examination(Hair) KOH",285.0],["HIGH VAGINAL SWAB CULTURE + SENSITIVITY",200.0],["Nasal swab Culture & Sensitivity",200.0],["Nasopharyngeal Swab Culture & Sensitivity",200.0],["Neisseria Gonorrohea Culture & Sensitivity",200.0],["OTHER SPECIMEN BACTERIAL CULTURE +SENSITIVITY",200.0],["Urethral discharge C/S",200.0],["COVID19 -by PCR-",149.0],["COVID-19 -By PCR- For 'Nahdi'",191.31],["COVID-19 -By PCR- -Home Visit-",249.0],["NEW IQAMA CHECK-UP",666.0],["HIV. IQAMA",99.0],["COVID-19 PCR PREMUIM",550.0],["BALADIA CHECK-UP",300.0],["NAHDAWY COVID-19 PCR (CAIRO LAB)",235.0],["PCR PREMIUM - HHC",750.0],["PCR FAMILY PACKAGE 2+1 FREE",298.0],["PCR PREMIUM FAMILY PACKAGE 2+1 FREE",1100.0],["PCR FAMILY PACKAGE 2+1 FREE - HHC",498.0],["PCR PREMIUM FAMILY PACKAGE 2+1 FREE - HHC",1500.0],["nitrazine test",100.0],["fern test",100.0],["strept A",100.0],["GRAM STAIN",85.0],["FUNGUS CULTURE BLOOD",350.0],["BLOOD CULTURE",300.0],["BodyFluid Routine Mycobact. Culture",375.0],["ALA WHOLE EXOME SEQUENCING (WES-SOLO)",2800.0],["ALA WHOLE EXOME SEQUENCING (WES-DUE)",5300.0],["ALA WHOLE EXOME SEQUENCING (WES-TRIO)",7300.0],["ALA WHOLE GENOME SEQUENCING (WGS)",9000.0],["ALA GENE PANEL (20 - 50 GENE)",2000.0],["ALA SINGLE GENE",1500.0],["ALA MICROARRAY",2750.0],["ALA FRAGILE X",1800.0],["ALA NIPT",1300.0],["ALA TARGETED MUTATION (SANGER)",800.0],["ALA FIISH ANALYSIS",1000.0],["ALA KARYOTYPING",700.0],["ALA - FAMILY CANCER SCREENING",1950.0],["ALA - EXTENDED GENE TEST",2600.0],["MOLECULAR DETECTION OF SEXUALLY TRANSMITTED DISEASE",900.0],["FOOD MARK TEST",1800.0],["FNAC",600.0],["LARGE BIOPSY",910.0],["MEDIUM BIOPSY",610.0],["PAP'S SMEAR",340.0],["SMALL BIOPSY",610.0],["PAP Smear with HPV",900.0],["NIPT",2000.0],["NEWBORN SCREEN TEST",400.0],["NON INVASIVE ( JANEEN) SCREEN",2500.0],["Ear swab",200.0],["Herpes Virus",250.0],["ANTI C C P",265.0],["ANTI SPERM ANTIBODY B150 SERUM",450.0],["ANTI SPERM ANTIBODY SEMEN",650.0],["ASOT",100.0],["BILH. ANTIBODY / SCHISTOSOMA AB.",250.0],["BRUCELLA TEST",150.0],["CHLAMYDIA",425.0],["CHLAMYDIA ANTIGEN",219.0],["CMV IGG",150.0],["CMV IGM",150.0],["CMV ANTI BODY SCREEN",300.0],["DENGUE FEVER",250.0],["FABRIN DEGRADALINE PRODUCT",285.0],["HBS AG",150.0],["HBV DNA QUANTITATIVES",1500.0],["HBeAG",250.0],["HCV",150.0],["HEPATITIS PROFILE",450.0],["HSV ANTIBODY SCREEN",765.0],["INFUENZA A & B TEST",260.0],["IgA",305.0],["Immunoglobulin Profile (IgG, IgA & IgM, IgE)",780.0],["IgM",305.0],["LESHMANIA ANTIBODY",325.0],["LUPUS ANTI COAGULANT",570.0],["MALARIA ANTIGEN TEST",95.0],["P.B. OR MONOSPOT",120.0],["RUBELLA ANTIBODY SCREEN",300.0],["RUBELLA IGM ANTIBODY",150.0],["SYST. LUPUS.E.(LE CELL)",130.0],["TB ANTI BODY SCREEN",250.0],["TORCH SCREEN",400.0],["TOXO PLASMA ANTIBODY",300.0],["TOXO PLASMA IGG",350.0],["TOXO PLASMA IGM",350.0],["THYROID ANTIBODY profile(Anti TSH receptor-Anti Peroxidase-Anti Thyroglobulin)",900.0],["WIDAL",150.0],["ANTI CARDIOLIPIN 1gm",610.0],["DSDNS",305.0],["Adeno Virus Abs",940.0],["Adenosine Deaminase",390.0],["ANTI CENTROMERE ABS( SO )",570.0],["Anti Intrinsic Factor Abs",660.0],["Anti Islet Cells Abs",370.0],["ANTI RNP( SO )",530.0],["ANTI SCL-70",390.0],["ANTI SMITH( SO )",530.0],["ANTI SSA + SSB(ANTI RO/ANTI LA)",620.0],["ANTI-NEUTROPHIL CYTOPLASMIC ANTIBODY (ANCA) ( C+P)",610.0],["ASPERGILLUS IGG + IGM( SO )",1050.0],["B-Cell CD20 Expression (Rituxan Sensitivity) by Flow Cytomet",1060.0],["BETA-2-GLYCOPROTEIN ABS(IGG,IGM).( SO )",650.0],["Bordetella Pertussis Abs (IgG. IgA)",780.0],["C1 Esterase Inhibitor Activity",650.0],["C1-ESTERASE INHIBITOR(PROTEIN)( SO )",650.0],["C1Q Complement Fraction Serum",425.0],["C2 Complement",425.0],["C5 Complement",425.0],["C6 Complement",425.0],["C7 Complement",650.0],["C8 Complement",425.0],["C9 Complement",425.0],["CA 27.29",465.0],["CA 50",505.0],["CA 72-4",505.0],["CACAO FOOD ALLERGEN",130.0],["CALPROTECTIN( SO )",465.0],["Candida albicans Abs (IgG. IgM. IgA)",600.0],["Candida DNA Qualitative by PCR",600.0],["Chlamydia (IgG)",219.0],["CLOSTRIDIUM DIFFICILE TOXIN IN STOOL",385.0],["COMPLEMENT 3 (C3)",330.0],["COMPLEMENT 4 (C4)",330.0],["Coxsackie A Antibodies Panel (Type2.4.7.9.10.16)",1055.0],["Coxsackie B Antibodies Panel (Type1.2.3.4.5.6)",320.0],["CRYOGLOBULINS",140.0],["DENGUE IGG",250.0],["Diphtheria Abs",470.0],["Duchenne/ Becker Muscle Dystrophy (DMD/BMD) Diagnostic Test",7280.0],["ECHINOCOCCUS ANTIBODIES",250.0],["EGG FOOD ALLERGEN",130.0],["ENA ABS (ANTI RNP/ANTI SM)( SO )",780.0],["ENDOMYSIUM IGA ABS (TRANSGLUTAMINASE)( SO )",405.0],["ENDOMYSIUM IGG ABS (TRANSGLUTAMINASE)( SO )",405.0],["Enterovirus Abs (coxsakie A.B & Echovirus",320.0],["Epstein Barr Virus (EBV) VCA IgG",350.0],["Epstein Barr Virus (EBV) VCA IgM",305.0],["EPSTEIN BARR VIRUS ABS IGG",350.0],["EPSTEIN BARR VIRUS ABS IGM",305.0],["Familial Mediterranean Fever (FMF) Mutations by PCR",7940.0],["GLIADIN ABS.IGA + IGG SPEC.",580.0],["GLUTAMATE-DECARBOXYLASE ABS (GAD) ( SO )",890.0],["HELICOBACTER PYLORI ABS IGA + IGG( SO )",300.0],["Helicobacter Pylori IgG by ELISA",300.0],["HEPATITIS - C VIRUS RNA (PCR) QUALITATIVE",915.0],["Hepatitis A Virus (HAV) Total",250.0],["HEPATITIS A VIRUS IGG (HAV IGG)",250.0],["HEPATITIS B (E) ANTIBODY (HBE AB)",250.0],["HEPATITIS B CORE ANTIBODY TOTAL(HBC AB TOTAL)",250.0],["HEPATITIS B CORE IGM (HBC IGM)",305.0],["Hepatitis B Virus By PCR (Qualitative)",1365.0],["HEPATITIS C GENOTYPING,GENOTYPES (1-6)( SO )",1990.0],["Hepatitis C Virus (HCV) Genotyping",1520.0],["HEPATITIS C VIRUS IGM (HCV-IGM.)",505.0],["HEPATITIS DELTA ABS( SO )",450.0],["Hepatitis Delta Virus (HDV) IgM",840.0],["Hepatitis Delta Virus (HDV) RNA. Qualitative. Real-time PCR",505.0],["HEPATITIS-B VIRUS DNA (PCR) QUANTITATIVE",1825.0],["HEPATITIS-C VIRUS RNA (PCR) QUANTITATIVE",1825.0],["HERPES SIMPLEX VIRUS 1+2 PCR( SO )",800.0],["HERPES SIMPLEX VIRUS 2 IGG",230.0],["Herpes simplex Virus HSV 1.2 IgM. IgG (CSF)",520.0],["Herpes Virus (HSV) 1 IgG",230.0],["Herpes Virus (HSV) 1 IgM",245.0],["HTLV- I/II Antibody with Reflex To Confirmatory Assay",305.0],["Human Papilloma Virus (HPV) by PCR",1200.0],["Legionella Abs (IgG. IgM)",1195.0],["Leptospira Ab Screen W/reflex To Titer",650.0],["LKM ( LIVER KIDNEY MICROSOMAL ANTIBODIES)",600.0],["MEASLES IGM",305.0],["MRSA NASAL SCREEN PCR",1125.0],["MUMPS IGG",230.0],["MUMPS IGM",230.0],["MYCO TBRIF RESISTANT DETECTION PCR",1205.0],["MYCOPLASMA IGM",230.0],["Myelin Basic Protein (CSF)",690.0],["Pneumocystis jirovecii (P.carinii)",2390.0],["Polio virus Ab IgG",657.0],["Polyoma JCV DNA by PCR",800.0],["Q Fever (Coxiella burnetii) IgG.IgM. with Reflex to Titer",305.0],["Qualitative detection of Cytomegalovirus (CMV) DNA by Real T",465.0],["Quantitative Determination of Cytomegalovirus (CMV) DNA by R",800.0],["RAST IGE (HX2, MX1, FX5)",550.0],["ROTA/ADENO VIRUS",220.0],["TB (AFB) Film. sputum",100.0],["TB (AFB) Film. urine",100.0],["TB PCR (QUALITATIVE)",1210.0],["TB QUANTIFERON",860.0],["URINE PROTEIN ELECTROPHORESIS",300.0],["VARICELLA ZOSTER IGG",385.0],["VARICELLA ZOSTER IGM",340.0],["Varicella Zoster Virus (VZV) by PCR",960.0],["Premarital Tests",850.0],["Antistreptolysin O titre",100.0],["AMYLOID A PROTEIN",1000.0],["RAST FOOD",550.0],["GENETIC TESTING FOR CELIAC DISEASE",1500.0],["HLA A,B,C DRB1 AND DQ HIGH RESOLUTION",6900.0],["HLA B27",1050.0],["HLA DQ6",2010.0],["HLA DR15",2010.0],["HLA-A, B, C LOW RESOLUTION TYPING",5250.0],["HLA-B51",1800.0],["HLA-B57:01 TYPING BY REAL TIME PCR",2400.0],["HLA CLASS I AND II ANTIBODIES",10086.0],["CH50 TOTAL HAEMOLYTIC COMPLEMENT",552.0],["ANTI-PHOSPHOLIPID SYNDROME TEST",1440.0],["SELENIUM",2400.0],["ANTI-BETA 2 GLYCOPROTEIN ABS (IGG)",1950.0],["ANTI-BETA 2 GLYCOPROTEIN ABS (IGM)",1950.0],["FILARIAL ABS IGG",963.0],["FIBRO TEST-ACTI TEST",789.0],["FIBROMAX",4800.0],["CHLAMYDIA TRACHOMATIS DNA BY REAL-TIME PCR",1200.0],["NEISSERIA GONORRHOEAE DNA BY REAL-TIME PCR",1200.0],["TRICHOMONAS VAGINALIS DNA BY REAL-TIME PCR",1200.0],["MYCOPLASMA GENITALIUM DNA BY REAL-TIME PCR",1200.0],["UREAPLASMA UREALYTICUM DNA BY REAL-TIME PCR",1200.0],["UREAPLASMA PARVUM DNA BY REAL- TIME PCR",1200.0],["MYCOPLASMA HOMINIS DNA BY REAL- TIME PCR",1200.0],["COVID-19 ANTIBODY IGG",450.0],["Pre-Employment Check 'HIV,HCV,HBS As'",450.0],["ANTI SMOOTH MUSCLE AB (ASMA)",360.0]]}</script>
+<script>
+{
+const D=JSON.parse(document.getElementById('data').textContent);
+const GN=[["تحاليل الدم العامة","General blood tests"],["الفيتامينات والمعادن والأملاح","Vitamins, minerals & salts"],["السكر","Diabetes"],["الدهون والقلب","Lipids & heart"],["الكبد والبنكرياس","Liver & pancreas"],["الكلى والبول","Kidney & urine"],["الغدة والهرمونات","Thyroid & hormones"],["البروستاتا","Prostate"],["الالتهابات والمناعة والحساسية","Inflammation, immunity & allergy"],["العدوى","Infections"],["الحمل والجنين","Pregnancy"],["الأورام","Tumour markers"],["البراز والسائل المنوي","Stool & semen"]];
+const FAST={"صيام 4 ساعات":"Fasting 4 hours","صيام 10-12 ساعة (مسموح بالماء)":"Fasting 10–12 hours (water allowed)"};
+const T={
+ar:{tag:'اكتب تحاليل الضيف، وتطلع لك أرخص طريقة فورًا',ph:'اكتب اسم التحليل… فيتامين د، CBC، سكر تراكمي',sel:'تحاليل الضيف',rst:'ابدأ من جديد',
+ empty:'لسه مفيش تحاليل. اكتب اسم التحليل فوق ودوس عليه.',pop:'الأكثر طلبًا',well:'تحاليل نهدي ويل',cash:'تحاليل تانية · سعر الكاش',none:'مفيش تحليل بالاسم ده. جرّب جزء أقصر أو بالإنجليزي.',
+ inPk:'في الباقات بس',idleT:'الإجابة هتظهر هنا',idleS:'اختار تحليل أو أكتر، وهنقولك أرخص طريقة: باقة، أو Mix & Match، أو الاتنين مع بعض.',
+ best:'أفضل سعر للضيف',choice:'اختيارك',mixOnly:'Mix & Match',pkPlus:n=>`+ ${n} بالـ Mix & Match`,cur:'ر.س',saves:v=>`بيوفّر ${v} ر.س`,
+ tPk:'باقة',tMix:'Mix',tCash:'كاش',incl:'فيها',bonus:n=>`+ ${n} تحاليل زيادة في الباقة ببلاش · اعرضهم`,bonusHide:'اخفي التحاليل',
+ clinic:'في العيادة',home:'زيارة منزلية',code:'كود MIX20: خصم 20% على تحاليل الـ Mix',mixDisc:'خصم MIX20',total:'الإجمالي',
+ copy:'انسخ العرض',wa:'واتساب',copied:'اتنسخ ✓',other:'اختيارات تانية',more:v=>`+${v} ر.س`,backBest:'← ارجع لأفضل سعر',
+ qT:'عرض سعر التحاليل — صيدليات النهدي',qTests:'التحاليل',lng:'English',n:n=>`(${n})`,
+ foot:'أسعار الباقات والـ Mix & Match من أداة محمد أبو العطا (wellness-search). التحاليل اللي برّه القائمة بسعر الكاش. Jeddah Team.'},
+en:{tag:"Type the guest's tests, get the cheapest way straight away",ph:'Type a test… vitamin D, CBC, HbA1c',sel:"Guest's tests",rst:'Restart',
+ empty:'No tests yet. Type a test name above and tap it.',pop:'Most asked',well:'Nahdi Well tests',cash:'Other tests · cash price',none:'No test with that name. Try a shorter part or Arabic.',
+ inPk:'Package only',idleT:'The answer appears here',idleS:'Pick one or more tests and you get the cheapest way: a package, Mix & Match, or both together.',
+ best:'Best price for the guest',choice:'Your choice',mixOnly:'Mix & Match',pkPlus:n=>`+ ${n} on Mix & Match`,cur:'SAR',saves:v=>`Saves ${v} SAR`,
+ tPk:'Package',tMix:'Mix',tCash:'Cash',incl:'Covers',bonus:n=>`+ ${n} more tests in the package at no extra cost · show`,bonusHide:'Hide tests',
+ clinic:'In clinic',home:'Home visit',code:'Code MIX20: 20% off the Mix tests',mixDisc:'MIX20 discount',total:'Total',
+ copy:'Copy quote',wa:'WhatsApp',copied:'Copied ✓',other:'Other options',more:v=>`+${v} SAR`,backBest:'← Back to best price',
+ qT:'Lab test quote — Nahdi Pharmacy',qTests:'Tests',lng:'عربي',n:n=>`(${n})`,
+ foot:"Package and Mix & Match prices from Mohammed Abu Al-Ata's wellness-search tool. Tests outside it use the cash price. Jeddah Team."}};
+
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const AD='٠١٢٣٤٥٦٧٨٩';
+const norm=s=>String(s??'').toLowerCase().replace(/[ً-ْـ]/g,'').replace(/[أإآ]/g,'ا').replace(/ة/g,'ه').replace(/ى/g,'ي').replace(/[٠-٩]/g,d=>AD.indexOf(d)).replace(/[^\p{L}\p{N}+]+/gu,' ').trim();
+const AL={'فيتامين':'vitamin|vit','د':'d','ب12':'b12','سكر':'glucose|a1c|fbs|sugar|diabet','تراكمي':'a1c','hba1c':'a1c','a1c':'a1c','hb':'hb|hemoglobin','fbs':'fbs|fasting','صايم':'fbs|fasting','دهون':'lipid|cholesterol|trigly|ldl|hdl','كوليسترول':'cholesterol','ثلاثيه':'trigly','غده':'thyroid|tsh|t3|t4','درقيه':'thyroid|tsh|t3|t4','حديد':'iron|ferritin|tibc','مخزون':'ferritin','انيميا':'cbc|ferritin|iron','كبد':'liver|lft|ast|alt|sgot|sgpt|bilirubin','كلي':'renal|kidney|creat|urea','صوره':'cbc','دم':'cbc|blood','هرمون':'hormone|fsh|lh|prolactin|testosterone|estradiol','حمل':'pregnan|hcg','بول':'urine','براز':'stool','كالسيوم':'calcium','زنك':'zinc','ماغنسيوم':'magnesium','بوتاسيوم':'potassium','صوديوم':'sodium','شعر':'hair','عظام':'bone|calcium|vitamin d','نقرس':'uric','قلب':'heart|cardiac|troponin|lipid','التهاب':'crp|esr','روماتيزم':'rheumatoid|anti ccp|aso','فيروس':'virus|hepatitis','كبدي':'hepatitis','بروستاتا':'psa','جرثومه':'pylori','حساسيه':'ige|rast|allerg','تكيس':'amh|lh|fsh|testosterone','مبايض':'amh'};
+const has=(k,a)=>a.length<2?(' '+k).includes(' '+a):k.includes(a);
+const tokMatch=(tok,k)=>{const al=(AL[tok]||'').split('|').filter(Boolean);if(al.length)return al.some(a=>has(k,a))||has(k,tok);return has(k,tok)||(tok.length>=6&&k.includes(tok.slice(0,5)))};
+
+const W=D.t.map((n,i)=>({i,n,g:D.g[i],p:D.pr[i],k:norm(n+' '+GN[D.g[i]][0]+' '+GN[D.g[i]][1])}));
+const X=D.x.map((r,i)=>({i,n:r[0],p:r[1],k:norm(r[0])}));
+const money=v=>(Math.round(v*100)/100).toLocaleString('en-US',{maximumFractionDigits:2});
+const POP=['Vitamin D','CBC','Hemoglobin A1C Profile','TSH','Ferritin','Lipid Profile','Vitamin B12','Liver Function Test (LFT)'].map(n=>W.findIndex(w=>w.n.toLowerCase()===n.toLowerCase()||w.n.toLowerCase().startsWith(n.toLowerCase()))).filter(i=>i>=0).slice(0,6);
+
+let lang='ar',S=[],E=[],code=false,pick=null,showBonus=false;
+try{const s=localStorage.getItem('mm2.lang');if(s==='ar'||s==='en')lang=s}catch(e){}
+const t=k=>T[lang][k];
+const gname=g=>GN[g][lang==='ar'?0:1];
+const pkName=p=>lang==='ar'?p.a:p.e, pkOther=p=>lang==='ar'?p.e:p.a;
+
+/* ---------- the one answer ---------- */
+function solve(){
+ if(!S.length&&!E.length)return [];
+ const xs=E.reduce((s,i)=>s+X[i].p,0);
+ const mixOf=ids=>{let s=0;for(const i of ids){if(D.pr[i]==null)return null;s+=D.pr[i]}return s};
+ const C=[];
+ const add=(ks,cov)=>{const rest=S.filter(i=>!cov.has(i));const ms=mixOf(rest);if(ms==null)return;
+  const pk=ks.reduce((s,k)=>s+D.pk[k].p,0),md=code?Math.round(ms*20)/100:0;
+  C.push({ks,rest,pk,ms,md,xs,tot:Math.round((pk+ms-md+xs)*100)/100,bonus:ks.length?[...new Set(ks.flatMap(k=>D.pk[k].t))].filter(i=>!S.includes(i)).length:0})};
+ add([],new Set());
+ D.pk.forEach((p,k)=>{if(S.some(i=>p.t.includes(i)))add([k],new Set(p.t))});
+ if(!C.length){for(let a=0;a<D.pk.length;a++)for(let b=a+1;b<D.pk.length;b++){const cov=new Set([...D.pk[a].t,...D.pk[b].t]);if(S.every(i=>cov.has(i)||D.pr[i]!=null))add([a,b],cov)}}
+ C.sort((a,b)=>a.tot-b.tot||a.rest.length-b.rest.length||b.bonus-a.bonus);
+ const seen=new Set();return C.filter(c=>{const k=c.ks.join('+');if(seen.has(k))return false;seen.add(k);return true});
+}
+const keyOf=c=>c.ks.join('+')||'mix';
+
+/* ---------- render ---------- */
+function renderStatic(){
+ const r=document.documentElement;r.lang=lang;r.dir=lang==='ar'?'rtl':'ltr';
+ document.querySelectorAll('[data-t]').forEach(n=>n.textContent=t(n.dataset.t));
+ $('q').placeholder=t('ph');
+ $('lang').innerHTML='<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9.25"/><path d="M2.75 12h18.5M12 2.75c2.5 2.6 3.8 5.7 3.8 9.25s-1.3 6.65-3.8 9.25M12 2.75C9.5 5.35 8.2 8.45 8.2 12s1.3 6.65 3.8 9.25"/></svg><span>'+t('lng')+'</span>';
+}
+function renderRes(){
+ const q=$('q').value;$('clr').hidden=!q;
+ const toks=norm(q).split(' ').filter(Boolean);
+ if(!toks.length){$('res').hidden=true;$('res').innerHTML='';return}
+ const rank=(a,b)=>(b.k.startsWith(toks[0])-a.k.startsWith(toks[0]))||(a.n.length-b.n.length);
+ const w=W.filter(x=>toks.every(tk=>tokMatch(tk,x.k))).sort(rank).slice(0,30);
+ const x=X.filter(z=>toks.every(tk=>tokMatch(tk,z.k))).sort(rank).slice(0,w.length?6:20);
+ let h='';
+ if(w.length)h+=`<h4>${esc(t('well'))}</h4>`+w.map(z=>{const on=S.includes(z.i);return `<button type="button" class="ri${on?' on':''}" data-w="${z.i}"><span class="nm"><b class="ltr">${esc(z.n)}</b><small>${esc(gname(z.g))}</small></span>${z.p!=null?`<span class="pt num">${money(z.p)}</span>`:`<span class="pt pk">${esc(t('inPk'))}</span>`}<span class="ck">${on?'✓':'+'}</span></button>`}).join('');
+ if(x.length)h+=`<h4>${esc(t('cash'))}</h4>`+x.map(z=>{const on=E.includes(z.i);return `<button type="button" class="ri${on?' on':''}" data-x="${z.i}"><span class="nm"><b class="ltr">${esc(z.n)}</b></span><span class="pt num">${money(z.p)}</span><span class="ck">${on?'✓':'+'}</span></button>`}).join('');
+ $('res').innerHTML=h||`<div class="none">${esc(t('none'))}</div>`;$('res').hidden=false;
+}
+function renderSel(){
+ const n=S.length+E.length;
+ $('cnt').textContent=n?t('n')(n):'';
+ $('reset').hidden=!n;$('empty').hidden=!!n;$('empty').textContent=t('empty');
+ $('chips').innerHTML=S.map(i=>`<button type="button" class="chip gl" data-rw="${i}"><span class="ltr">${esc(W[i].n)}</span><span class="x" aria-hidden="true">×</span></button>`).join('')+
+  E.map(i=>`<button type="button" class="chip gl cash" data-rx="${i}"><span class="ltr">${esc(X[i].n)}</span><span class="ct">${esc(t('tCash'))}</span><span class="x" aria-hidden="true">×</span></button>`).join('');
+ $('sug').innerHTML=n?'':`<span class="sub" style="width:100%">${esc(t('pop'))}</span>`+POP.map(i=>`<button type="button" class="gl" data-pw="${i}"><span class="ltr">${esc(W[i].n)}</span></button>`).join('');
+}
+function renderAns(){
+ const C=solve(),a=$('ans');
+ if(!C.length){a.innerHTML=`<div class="idle"><div class="ic gl"><svg viewBox="0 0 24 24"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.7 3h10.6a2 2 0 0 0 1.7-3l-5-9V3"/><path d="M7.5 15h9"/></svg></div><b>${esc(t('idleT'))}</b>${esc(t('idleS'))}</div>`;return}
+ let c=C[0],isBest=true;
+ if(pick){const f=C.find(z=>keyOf(z)===pick);if(f&&f!==C[0]){c=f;isBest=false}else pick=null}
+ const single=C.find(z=>!z.ks.length), base=single?single.ms+single.xs:null, sv=base!=null?Math.round((base-c.tot)*100)/100:0;
+ const title=c.ks.length?c.ks.map(k=>pkName(D.pk[k])).join(' + '):t('mixOnly');
+ const subt=c.ks.length?c.ks.map(k=>pkOther(D.pk[k])).join(' + ')+(c.rest.length?'  '+t('pkPlus')(c.rest.length):''):'';
+ const P=c.ks.map(k=>D.pk[k]);
+ const bd=[];if(P.some(p=>p.c))bd.push(`<span>${esc(t('clinic'))}</span>`);if(P.length&&P.every(p=>p.h))bd.push(`<span>${esc(t('home'))}</span>`);
+ [...new Set(P.map(p=>p.f).filter(Boolean))].forEach(f=>bd.push(`<span class="fs">${esc(lang==='ar'?f:(FAST[f]||f))}</span>`));
+ let L='';
+ P.forEach((p,j)=>{const cov=S.filter(i=>p.t.includes(i)&&!c.ks.slice(0,j).some(k=>D.pk[k].t.includes(i)));
+  L+=`<li class="hd2"><span>${esc(pkName(p))}<span class="tg p">${esc(t('tPk'))}</span></span><span class="num">${money(p.p)}</span></li>`+(cov.length?`<li class="in"><span class="ltr">${esc(t('incl'))}: ${cov.map(i=>esc(W[i].n)).join(', ')}</span></li>`:'')});
+ c.rest.forEach(i=>L+=`<li><span><span class="ltr">${esc(W[i].n)}</span><span class="tg m">${esc(t('tMix'))}</span></span><span class="num">${money(D.pr[i])}</span></li>`);
+ if(c.md)L+=`<li class="dc"><span>${esc(t('mixDisc'))}</span><span class="num">−${money(c.md)}</span></li>`;
+ E.forEach(i=>L+=`<li><span><span class="ltr">${esc(X[i].n)}</span><span class="tg c">${esc(t('tCash'))}</span></span><span class="num">${money(X[i].p)}</span></li>`);
+ const bonusIds=c.ks.length?[...new Set(c.ks.flatMap(k=>D.pk[k].t))]:[];
+ const mixCnt=c.rest.length;
+ let h=(isBest?`<span class="eyebrow">★ ${esc(t('best'))}</span>`:`<button type="button" class="back" data-back="1">${esc(t('backBest'))}</button><br><span class="eyebrow" style="color:var(--pri-2);background:rgba(17,126,194,.12)">${esc(t('choice'))}</span>`)+
+  `<h2 class="ttl">${esc(title)}</h2>`+(subt?`<div class="sub">${esc(subt)}</div>`:'')+
+  `<div class="price"><b class="num">${money(c.tot)}</b><span>${esc(t('cur'))}</span></div>`+
+  (sv>0.009?`<span class="save">${esc(t('saves')(money(sv)))}</span>`:'')+
+  (bd.length?`<div class="badges">${bd.join('')}</div>`:'')+
+  `<ul class="lines">${L}</ul>`+
+  (c.bonus?`<button type="button" class="bonus" data-bonus="1">${esc(showBonus?t('bonusHide'):t('bonus')(c.bonus))}</button>`+(showBonus?`<div class="blist">${bonusIds.map(i=>`<span class="${S.includes(i)?'me':''}">${esc(W[i].n)}</span>`).join('')}</div>`:''):'')+
+  (S.some(i=>D.pr[i]!=null)?`<div class="code gl"><span>${esc(t('code'))}</span><button type="button" class="sw" role="switch" aria-checked="${code}" aria-label="MIX20" data-code="1"></button></div>`:'')+
+  `<div class="act"><button type="button" class="gl pr" data-copy="1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2.5"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg>${esc(t('copy'))}</button><button type="button" class="gl wa" data-wa="1"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.4 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.3.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.1.1.6-.1 1.2Z"/></svg>${esc(t('wa'))}</button></div>`;
+ const others=C.filter(z=>z!==c).slice(0,4);
+ if(others.length)h+=`<div class="alts"><h3>${esc(t('other'))}</h3>`+others.map(z=>{const nm=z.ks.length?z.ks.map(k=>pkName(D.pk[k])).join(' + '):t('mixOnly');const sb=z.ks.length&&z.rest.length?t('pkPlus')(z.rest.length):(z.bonus?t('bonus')(z.bonus).split('·')[0]:'');
+  return `<button type="button" class="alt gl" data-pick="${keyOf(z)}"><span class="nm"><b>${esc(nm)}</b>${sb?`<small>${esc(sb)}</small>`:''}</span><span><span class="tp num">${money(z.tot)}</span><span class="df num">${esc(t('more')(money(z.tot-c.tot)))}</span></span></button>`}).join('')+'</div>';
+ a.innerHTML=h;a._c=c;
+}
+function quote(){
+ const c=$('ans')._c;if(!c)return '';const cur=t('cur'),lines=[t('qT'),''];
+ c.ks.forEach(k=>lines.push(`• ${pkName(D.pk[k])} (${D.pk[k].e}): ${money(D.pk[k].p)} ${cur}`));
+ c.rest.forEach(i=>lines.push(`• ${W[i].n} (Mix & Match): ${money(D.pr[i])} ${cur}`));
+ if(c.md)lines.push(`• ${t('mixDisc')}: −${money(c.md)} ${cur}`);
+ E.forEach(i=>lines.push(`• ${X[i].n}: ${money(X[i].p)} ${cur}`));
+ lines.push('',`${t('qTests')}: ${[...S.map(i=>W[i].n),...E.map(i=>X[i].n)].join(', ')}`,`${t('total')}: ${money(c.tot)} ${cur}`);
+ return lines.join('\n');
+}
+function all(){renderStatic();renderRes();renderSel();renderAns()}
+function toast(m){const o=$('toast');o.textContent=m;o.classList.add('on');clearTimeout(o._t);o._t=setTimeout(()=>o.classList.remove('on'),1500)}
+
+/* ---------- events ---------- */
+$('q').addEventListener('input',renderRes);
+$('q').addEventListener('keydown',e=>{if(e.key==='Enter'){const f=$('res').querySelector('.ri');if(f){e.preventDefault();f.click()}}if(e.key==='Escape'){$('q').value='';renderRes()}});
+$('clr').addEventListener('click',()=>{$('q').value='';renderRes();$('q').focus()});
+$('res').addEventListener('click',e=>{const b=e.target.closest('.ri');if(!b)return;
+ if(b.dataset.w!=null){const i=+b.dataset.w,k=S.indexOf(i);k<0?S.push(i):S.splice(k,1)}else{const i=+b.dataset.x,k=E.indexOf(i);k<0?E.push(i):E.splice(k,1)}
+ pick=null;showBonus=false;$('q').value='';renderRes();renderSel();renderAns();$('q').focus()});
+$('chips').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;if(b.dataset.rw!=null)S=S.filter(i=>i!==+b.dataset.rw);else E=E.filter(i=>i!==+b.dataset.rx);pick=null;renderRes();renderSel();renderAns()});
+$('sug').addEventListener('click',e=>{const b=e.target.closest('[data-pw]');if(!b)return;S.push(+b.dataset.pw);renderSel();renderAns()});
+$('reset').addEventListener('click',()=>{S=[];E=[];code=false;pick=null;showBonus=false;$('q').value='';renderRes();renderSel();renderAns();window.scrollTo({top:0,behavior:'smooth'});$('q').focus()});
+$('ans').addEventListener('click',async e=>{
+ const b=e.target.closest('button');if(!b)return;
+ if(b.dataset.pick){pick=b.dataset.pick;showBonus=false;renderAns();if(innerWidth<821)$('ans').scrollIntoView({behavior:'smooth',block:'start'})}
+ else if(b.dataset.back){pick=null;showBonus=false;renderAns()}
+ else if(b.dataset.bonus){showBonus=!showBonus;renderAns()}
+ else if(b.dataset.code){code=!code;renderAns()}
+ else if(b.dataset.copy){try{await navigator.clipboard.writeText(quote());toast(t('copied'))}catch(err){const ta=document.createElement('textarea');ta.value=quote();document.body.appendChild(ta);ta.select();try{document.execCommand('copy');toast(t('copied'))}catch(x){}ta.remove()}}
+ else if(b.dataset.wa){open('https://wa.me/?text='+encodeURIComponent(quote()),'_blank','noopener')}
+});
+$('lang').addEventListener('click',()=>{lang=lang==='ar'?'en':'ar';try{localStorage.setItem('mm2.lang',lang)}catch(e){}all()});
+addEventListener('pointerdown',e=>{const b=e.target.closest('.gl');if(!b)return;const r=b.getBoundingClientRect();b.style.setProperty('--mx',(e.clientX-r.left)+'px');b.style.setProperty('--my',(e.clientY-r.top)+'px')},{passive:true});
+document.addEventListener('keydown',e=>{if(e.key==='/'&&document.activeElement.tagName!=='INPUT'){e.preventDefault();$('q').focus()}});
+window.__mm={solve,set:(s,e,c)=>{S=s;E=e||[];code=!!c;pick=null;renderSel();renderAns()},D,W,X};
+all();
+}
+</script>
+</body>
+</html>
